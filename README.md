@@ -2,7 +2,12 @@
 
 Tiểu luận môn Cấu trúc dữ liệu và giải thuật.
 
-**Nhóm thực hiện:** <họ tên - MSSV của từng thành viên>
+**Nhóm thực hiện: Nhóm G** 
+Võ Quốc Anh – 31251021285
+Lê Hoàng Phúc – 31231026618
+Nguyễn Quang Huy – 31251022333
+Trần Thanh Trúc - 31251021088
+
 
 ## Giới thiệu
 Chương trình console giải mê cung trên lưới 2D (di chuyển 4 hướng: lên, xuống, trái, phải) bằng ba cách cài đặt, đồng thời sinh mê cung, vẽ trực quan, kiểm thử và đo hiệu năng để so sánh các thuật toán.
