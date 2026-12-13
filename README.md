@@ -1,6 +1,6 @@
-# Giải mê cung bằng BFS và DFS (C#)
+# Giải mê cung bằng BFS và DFS
 
-Tiểu luận môn Cấu trúc dữ liệu và giải thuật.
+Tiểu luận môn Cấu trúc dữ liệu và giải thuật
 
 **Nhóm thực hiện: Nhóm G** 
 Võ Quốc Anh – 31251021285
