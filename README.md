@@ -3,10 +3,10 @@
 Tiểu luận môn Cấu trúc dữ liệu và giải thuật
 
 **Nhóm thực hiện: Nhóm G** 
-Võ Quốc Anh – 31251021285
-Lê Hoàng Phúc – 31231026618
-Nguyễn Quang Huy – 31251022333
-Trần Thanh Trúc - 31251021088
+- **Võ Quốc Anh – 31251021285
+- **Lê Hoàng Phúc – 31231026618
+- **Nguyễn Quang Huy – 31251022333
+- **Trần Thanh Trúc - 31251021088
 
 
 ## Giới thiệu
